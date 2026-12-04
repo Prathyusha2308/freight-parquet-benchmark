@@ -1,0 +1,4 @@
+DuckDB 2.0.1 | Linux x86_64 | 1 thread
+Identical result (count, weight): (20000, 1019942)
+Flat           2.35 ms ██████████████████████████████
+Partitioned    1.28 ms ████████████████
